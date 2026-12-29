@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InternTrack – Internship portal</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<site-header></site-header>
+<main>
+  <section class="hero wrap">
+    <div>
+      <h1>Find an internship and see where you stand.</h1>
+      <p class="lead">Browse student roles, apply in a minute and follow each application from one page.</p>
+      <a class="btn" href="#roles">Browse roles</a>
+    </div>
+    <status-tracker></status-tracker>
+  </section>
+  <section id="roles" class="wrap">
+    <h2>Open roles</h2>
+    <role-list></role-list>
+  </section>
+  <section id="how" class="band">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Pick a role</h3><p>Filter by the kind of work you want to learn.</p></li>
+        <li><h3>Send your details</h3><p>Your name, email and chosen role are enough to start.</p></li>
+        <li><h3>Follow the status</h3><p>Check whether you are applied, shortlisted or selected.</p></li>
+      </ol>
+    </div>
+  </section>
+  <section id="apply" class="wrap narrow">
+    <h2>Apply now</h2>
+    <apply-form></apply-form>
+  </section>
+</main>
+<site-footer></site-footer>
+<script src="js/data.js"></script>
+<script src="js/components/layout.js"></script>
+<script src="js/components/status-tracker.js"></script>
+<script src="js/components/roles.js"></script>
+<script src="js/components/apply-form.js"></script>
+</body>
+</html>
